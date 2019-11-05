@@ -1,14 +1,14 @@
 # **Projeto**
 
-## _1ª parte: **7 reinos**_
-_### nome do projeto:_ 7 reinos com java
-_### tipo de projeto:_ informativo
-_### justificativa:_ ligar assuntos escolares com tecnologia
-_### objetivo:_ mostrar que é possível educar mesmo sendo por meio da tecnologia
-_### organização/cliente:_ livre
-_### programa:_ java
-_### área executora:_ java
-_### descrição:_ Facilitar o manuseio da biologia para o aprendizado
-_### escopo:_ -
-_### premissas:_ -
-_### restrições:_ livre
+## _1º : **7 reinos**_
+_**Nome do projeto:**_ 7 reinos com java;
+_**Tipo de projeto:**_ informativo;
+_**Justificativa:**_ ligar assuntos escolares com tecnologia;
+_**Objetivo:**_ mostrar que é possível educar mesmo sendo por meio da tecnologia;
+_**Organização/cliente:**_ livre;
+_**Programa:**_ java;
+_**Área executora:**_ Copilador de java (ex:. NetBeans);
+_**Descrição:**_ Facilitar o manuseio da biologia para o aprendizado;
+_**Escopo:**_ - ;
+_**Premissas:**_ - ;
+_**Restrições:**_ livre;
