@@ -1,6 +1,6 @@
 # **Projeto**
 
-## _1º : **7 reinos**_
+## _1º projeto - **7 reinos**_
 _**Nome do projeto:**_ 7 reinos com java;
 _**Tipo de projeto:**_ informativo;
 _**Justificativa:**_ ligar assuntos escolares com tecnologia;
